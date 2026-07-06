@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="tab_card_height">228dp</dimen>
+    <dimen name="tab_thumbnail_height">156dp</dimen>
+    <dimen name="tab_card_margin">8dp</dimen>
+    <dimen name="tab_card_radius">12dp</dimen>
+</resources>
